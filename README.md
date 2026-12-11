@@ -24,7 +24,7 @@
    - Private, peer-to-peer messaging between workers and employers.
    - Zero eavesdropping: Only the two active participants can see and send messages in a thread. Third parties cannot view or list other users' conversations.
    - 1-click chat initiation directly from Job Cards ("💬 Message Employer") and Worker Cards ("💬 Message Worker").
-3. **Real-World Twilio Regional Voice IVR (`+1 (737) 221-2163`)**:
+3. **Real-World Twilio Regional Voice IVR (`+1 (737) 250-8034`)**:
    - Direct integration with Twilio Voice Webhook (`/api/v1/telecom/ivr/twiml`).
    - Automated bilingual voice menus in **Kannada (ಕನ್ನಡ)** and **Hindi (हिन्दी)** using Amazon Polly Neural TTS (`Polly.Aditi`).
    - Supports any standard mobile or feature phone without internet.
@@ -44,9 +44,9 @@ The platform is connected to an active Twilio telecom number:
 
 | Live Hotline | Connected Webhook Endpoint | Regional Languages | Keypad Actions |
 | :--- | :--- | :--- | :--- |
-| **`+1 (737) 221-2163`** | `POST /api/v1/telecom/ivr/twiml` | Kannada (`kn-IN`) & Hindi (`hi-IN`) | `1` Register, `2` Find Jobs, `3` Fair Wage |
+| **`+1 (737) 250-8034`** | `POST /api/v1/telecom/ivr/twiml` | Kannada (`kn-IN`) & Hindi (`hi-IN`) | `1` Register, `2` Find Jobs, `3` Fair Wage |
 
-> 📱 **How to Test**: Dial **`+17372212163`** from any physical phone worldwide to experience the automated bilingual voice assistant. Alternatively, use the built-in virtual feature phone simulator on the web dashboard.
+> 📱 **How to Test**: Dial **`+17372508034`** from any physical phone worldwide to experience the automated bilingual voice assistant. Alternatively, use the built-in virtual feature phone simulator on the web dashboard.
 
 ---
 

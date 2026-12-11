@@ -213,7 +213,7 @@ $$\text{Recommended Daily Wage} = \left(\text{Base Rate} \times \text{Tier Multi
 ### 5.4 Regional IVR Telephony Gateway (Twilio & Web Simulator)
 
 Enables digital onboarding and job discovery for workers without internet or smartphones:
-- **Live Twilio Hotline**: Dial **`+1 (737) 221-2163`** from any phone.
+- **Live Twilio Hotline**: Dial **`+1 (737) 250-8034`** from any phone.
 - **Bilingual Greeting**: Greets the caller in Kannada and Hindi to select their language (`1` for Kannada, `2` for Hindi).
 - **Subsequent Interaction**: Conducts the entire session strictly in the selected language.
 - **Dual Input Modes**: Accepts both keypad DTMF tones and natural spoken speech (e.g., saying *"Electrician"* or *"ಬೆಂಗಳೂರು"*).
